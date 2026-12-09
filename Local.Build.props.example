@@ -1,0 +1,11 @@
+<Project>
+  <!-- Copy this file to Local.Build.props (git ignores that copy) and edit the three paths. -->
+  <PropertyGroup>
+    <!-- Valheim install folder (contains valheim_Data\Managed) -->
+    <GamePath>C:\path\to\steamapps\common\Valheim</GamePath>
+    <!-- Folder with BepInEx.dll, 0Harmony.dll, UnityEngine.dll, UnityEngine.CoreModule.dll, UnityEngine.PhysicsModule.dll -->
+    <LibsPath>C:\path\to\Libs</LibsPath>
+    <!-- Gale / r2modman profile that has Jotunn and Newtonsoft.Json installed -->
+    <ProfilePath>C:\path\to\profile</ProfilePath>
+  </PropertyGroup>
+</Project>

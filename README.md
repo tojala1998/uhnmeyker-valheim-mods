@@ -50,3 +50,13 @@ Based on **MissingPieces** by BentoG, maintained with VentureValheim/OrianaVentu
 [Original MissingPieces project](https://github.com/OrianaVenture/Valheim-MissingPieces)
 
 See `LICENSE` and `THIRD_PARTY_NOTICES.md` for attribution and licensing.
+
+## Building from source
+
+Requires the .NET SDK 8 and the .NET Framework 4.8 reference assemblies (the project targets net48; install the .NET Framework 4.8 Developer Pack, or restore the NuGet package `Microsoft.NETFramework.ReferenceAssemblies.net48` 1.0.3, which the csproj picks up from your NuGet cache), a Valheim install, BepInEx 5 reference DLLs and a mod-manager profile with Jotunn and Newtonsoft.Json. None of these are included in this repository.
+
+1. Copy `Local.Build.props.example` to `Local.Build.props` and set `GamePath`, `LibsPath` and `ProfilePath`.
+2. Run `.\build.ps1` (or `dotnet build -c Release`).
+3. The result is `bin\Release\net48\StairCorners.dll`.
+
+`Tools\` and `Tests\` hold the Python scripts that generate and check the mesh geometry. `THIRD_PARTY_NOTICES.md` explains the upstream MissingPieces attribution.

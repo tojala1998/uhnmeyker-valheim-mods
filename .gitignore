@@ -1,7 +1,10 @@
 bin/
 obj/
-Local.Build.props
+dist/
+.vs/
+*.user
+*.suo
 lib/
-Tests/bin/
-Tests/obj/
+Local.Build.props
 __pycache__/
+*.blend1
