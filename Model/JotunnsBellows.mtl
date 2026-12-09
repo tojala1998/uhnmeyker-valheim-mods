@@ -1,0 +1,20 @@
+newmtl Bloodgold
+Kd 1 1 1
+map_Kd Bloodgold.png
+
+newmtl DarkMetal
+Kd 1 1 1
+map_Kd DarkMetal.png
+
+newmtl MooseHide
+Kd 1 1 1
+map_Kd MooseHide.png
+
+newmtl Nornathread
+Kd 1 1 1
+map_Kd Nornathread.png
+
+newmtl Frostcore
+Kd 1 1 1
+map_Kd Frostcore.png
+
