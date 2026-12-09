@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CapeOfTheCallerFix</AssemblyName>
+    <RootNamespace>CapeOfTheCallerFix</RootNamespace>
+    <Version>0.1.0</Version>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <LibsPath Condition="'$(LibsPath)' == ''">$(MSBuildProjectDirectory)\..\Libs</LibsPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(LibsPath)\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(LibsPath)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="assembly_valheim"><HintPath>$(LibsPath)\assembly_valheim.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(LibsPath)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(LibsPath)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="CheckLibraries" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(LibsPath)\assembly_valheim.dll') Or !Exists('$(LibsPath)\BepInEx.dll') Or !Exists('$(LibsPath)\0Harmony.dll')" Text="Missing Valheim/BepInEx libraries in $(LibsPath). Place this project next to the Libs directory." />
+  </Target>
+</Project>

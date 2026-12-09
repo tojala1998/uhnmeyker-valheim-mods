@@ -1,0 +1,7 @@
+{
+  "name": "CapeOfTheCallerFix",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Cape of the Caller fix, lowering crafting requirement by one Galdr Table level, allowing quality 4 upgrades at level 6 and aligning its progression with other Deep North equipment.",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2351"]
+}
