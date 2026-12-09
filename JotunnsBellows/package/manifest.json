@@ -1,0 +1,10 @@
+
+{
+  "name": "JotunnsBellows",
+  "version_number": "1.0.4",
+  "website_url": "",
+  "description": "Black Forge Level 7 for Valheim 1.0. Jötunn's Bellows adds a Deep North-themed Black Forge improvement / Black Forge upgrade.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2351"
+  ]
+}
