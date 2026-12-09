@@ -1,0 +1,9 @@
+{
+  "name": "DebugFlyAnimationToggle",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Unofficial addon for Zen.ModLib that lets you toggle its debug-fly animation and restore the vanilla pose in-game.",
+  "dependencies": [
+    "ZenDragon-Zen_ModLib-1.14.22"
+  ]
+}
