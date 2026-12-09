@@ -1,0 +1,9 @@
+{
+  "name": "Server_devcommands_VanillaItemPickup",
+  "version_number": "1.115.1",
+  "website_url": "",
+  "description": "Fork of Server Devcommands that removes its automatic item pickup override and leaves Valheim's vanilla auto-pickup behavior untouched.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
