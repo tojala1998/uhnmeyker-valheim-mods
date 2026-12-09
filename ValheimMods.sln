@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JotunnsBellows", "JotunnsBellows\JotunnsBellows.csproj", "{17A48D30-DD89-4806-AF3B-98ACE50AE993}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JotunnsFocus", "JotunnsFocus\JotunnsFocus.csproj", "{71A16C41-F9CE-4797-886B-A957489FD886}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StairCorners", "StairCorners\StairCorners.csproj", "{2E64EA9E-B596-4B35-AC72-8F226569F50D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapeOfTheCallerFix", "CapeOfTheCallerFix\CapeOfTheCallerFix.csproj", "{200CB878-6AA7-4BBA-B109-20E2F583C05D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DebugFlyAnimationToggle", "DebugFlyAnimationToggle\DebugFlyAnimationToggle.csproj", "{607D9F67-7962-422B-83A6-D8E73E3F53CC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ServerDevcommands-VanillaItemPickup", "ServerDevcommands-VanillaItemPickup", "{1F052DFB-3DB3-4F5F-A55A-09045A9B9761}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerDevcommands", "ServerDevcommands-VanillaItemPickup\ServerDevcommands\ServerDevcommands.csproj", "{E536CC08-027C-4B1B-AF73-1FDE82752DF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{17A48D30-DD89-4806-AF3B-98ACE50AE993}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17A48D30-DD89-4806-AF3B-98ACE50AE993}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17A48D30-DD89-4806-AF3B-98ACE50AE993}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17A48D30-DD89-4806-AF3B-98ACE50AE993}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71A16C41-F9CE-4797-886B-A957489FD886}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71A16C41-F9CE-4797-886B-A957489FD886}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71A16C41-F9CE-4797-886B-A957489FD886}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71A16C41-F9CE-4797-886B-A957489FD886}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E64EA9E-B596-4B35-AC72-8F226569F50D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E64EA9E-B596-4B35-AC72-8F226569F50D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E64EA9E-B596-4B35-AC72-8F226569F50D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E64EA9E-B596-4B35-AC72-8F226569F50D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{200CB878-6AA7-4BBA-B109-20E2F583C05D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{200CB878-6AA7-4BBA-B109-20E2F583C05D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{200CB878-6AA7-4BBA-B109-20E2F583C05D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{200CB878-6AA7-4BBA-B109-20E2F583C05D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{607D9F67-7962-422B-83A6-D8E73E3F53CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{607D9F67-7962-422B-83A6-D8E73E3F53CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{607D9F67-7962-422B-83A6-D8E73E3F53CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{607D9F67-7962-422B-83A6-D8E73E3F53CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E536CC08-027C-4B1B-AF73-1FDE82752DF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E536CC08-027C-4B1B-AF73-1FDE82752DF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E536CC08-027C-4B1B-AF73-1FDE82752DF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E536CC08-027C-4B1B-AF73-1FDE82752DF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E536CC08-027C-4B1B-AF73-1FDE82752DF4} = {1F052DFB-3DB3-4F5F-A55A-09045A9B9761}
+	EndGlobalSection
+EndGlobal
