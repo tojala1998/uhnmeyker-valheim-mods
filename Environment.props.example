@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copy to Environment.props (gitignored). Every property is optional; drop the ones you do not need.
+-->
+<Project>
+  <PropertyGroup>
+    <!-- Folder holding the reference DLLs listed in Libs/README.md. Defaults to the Libs folder in this repository. -->
+    <!-- <LibsPath>C:\path\to\Libs</LibsPath> -->
+
+    <!-- Valheim install folder. Probed from the Steam registry keys when not set. -->
+    <!-- <GamePath>C:\Program Files (x86)\Steam\steamapps\common\Valheim</GamePath> -->
+
+    <!-- Gale / r2modman profile that has Jotunn and Newtonsoft.Json installed (StairCorners only). -->
+    <!-- <ProfilePath>$(AppData)\com.kesomannen.gale\valheim\profiles\Default</ProfilePath> -->
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,25 @@
+<Project>
+  <!--
+    Build wiring shared by every mod in this repository.
+
+    Everything here only fills in values that are still empty, so an Environment.props,
+    an environment variable, or -p:NAME=value on the command line always wins.
+  -->
+
+  <!-- Machine-local overrides (gitignored): copy Environment.props.example to Environment.props. -->
+  <Import Project="$(MSBuildThisFileDirectory)Environment.props"
+          Condition="Exists('$(MSBuildThisFileDirectory)Environment.props')" />
+
+  <PropertyGroup>
+    <!-- Folder with the reference DLLs (BepInEx, Harmony, Valheim and Unity assemblies). See Libs/README.md. -->
+    <LibsPath Condition="'$(LibsPath)' == ''">$(MSBuildThisFileDirectory)Libs</LibsPath>
+  </PropertyGroup>
+
+  <!-- Valheim install folder, only needed by mods that reference the game directory directly (StairCorners). -->
+  <PropertyGroup Condition="'$(GamePath)' == '' And '$(OS)' == 'Windows_NT'">
+    <GamePath>$([MSBuild]::GetRegistryValueFromView('HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 892970', 'InstallLocation', null, RegistryView.Registry64, RegistryView.Registry32))</GamePath>
+    <_SteamLibraryPath>$([MSBuild]::GetRegistryValueFromView('HKEY_CURRENT_USER\SOFTWARE\Valve\Steam', 'SteamPath', null, RegistryView.Registry32))</_SteamLibraryPath>
+    <GamePath Condition="!Exists('$(GamePath)') And '$(_SteamLibraryPath)' != ''">$(_SteamLibraryPath)\steamapps\common\Valheim</GamePath>
+    <GamePath Condition="!Exists('$(GamePath)')">C:\Program Files (x86)\Steam\steamapps\common\Valheim</GamePath>
+  </PropertyGroup>
+</Project>

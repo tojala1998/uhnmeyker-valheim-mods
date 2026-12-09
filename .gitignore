@@ -1,0 +1,15 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+__pycache__/
+*.blend1
+Local.Build.props
+Environment.props
+Directory.Build.props.user
+
+# Reference DLLs come from your own game install; see Libs/README.md
+Libs/*
+!Libs/README.md
