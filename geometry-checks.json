@@ -1,0 +1,16 @@
+{
+  "outer": {
+    "vertices": 660,
+    "triangles": 220,
+    "degenerate_triangles": 0,
+    "normals_winding_mismatch": 0,
+    "finite": true
+  },
+  "inner": {
+    "vertices": 506,
+    "triangles": 252,
+    "degenerate_triangles": 0,
+    "normals_winding_mismatch": 0,
+    "finite": true
+  }
+}

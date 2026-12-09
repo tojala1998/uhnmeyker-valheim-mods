@@ -1,0 +1,5 @@
+[
+  {"key":"stone","material":"Stone","vanilla":"stone_stair","cost":6},
+  {"key":"blackmarble","material":"Black Marble","vanilla":"blackmarble_stair","cost":6},
+  {"key":"grausten","material":"Grausten","vanilla":"piece_grausten_stonestair","cost":6}
+]

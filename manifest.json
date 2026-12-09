@@ -1,0 +1,11 @@
+{
+  "name": "StairCorners",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Six matching inner and outer stair corners for Stone, Black Marble and Grausten. A standalone MissingPieces fork with vanilla material recipes and Hammer menu ordering.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2350",
+    "ValheimModding-Jotunn-2.30.2",
+    "ValheimModding-JsonDotNET-13.0.4"
+  ]
+}

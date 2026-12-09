@@ -1,0 +1,7 @@
+bin/
+obj/
+Local.Build.props
+lib/
+Tests/bin/
+Tests/obj/
+__pycache__/
