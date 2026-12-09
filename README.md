@@ -1,6 +1,6 @@
 # Valheim mods by Uhnmeyker
 
-Source for my Valheim mods, one folder per mod, with shared build settings at the root. Each mod's own `README.md` is the page published on Hexium, plus build notes. All of them are on Hexium: **[valheim.hexium.gg/teams/Uhnmeyker](https://valheim.hexium.gg/teams/Uhnmeyker)**.
+Source for my Valheim mods, one folder per mod, with shared build settings at the root. Each mod's own `README.md` is the page published on Hexium, plus build notes. All of them are on Hexium: **[All my mods on Hexium](https://valheim.hexium.gg/?q=Uhnmeyker)**.
 
 | Folder | Mod | Version | License | Hexium |
 |---|---|---|---|---|
