@@ -1,0 +1,7 @@
+<Project>
+  <!-- Copy this file to Local.Build.props (git ignores that copy) and edit the path.
+       LibsPath is a folder holding the reference DLLs listed under "Building from source" in README.md. -->
+  <PropertyGroup>
+    <LibsPath>C:\path\to\your\Libs</LibsPath>
+  </PropertyGroup>
+</Project>
