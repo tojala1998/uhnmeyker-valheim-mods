@@ -1,5 +1,7 @@
 # Cape of the Caller Fix
 
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/CapeOfTheCallerFix)
+
 **THIS ENTIRE MOD IS A SPOILER, IF YOU DON'T KNOW WHAT IT IS, LEAVE THE PAGE NOW**
 
 The **Cape of the Caller** ordinarily requires a level 4 Galdr Table to craft, placing its final quality upgrade at **level 7**—two levels beyond what the vanilla game provides.

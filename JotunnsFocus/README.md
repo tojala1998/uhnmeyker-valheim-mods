@@ -1,5 +1,7 @@
 # Jötunn's Focus — Galdr Table Level 6 Improvement
 
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/JotunnsFocus)
+
 **A lore-friendly Galdr Table level 6 upgrade for Valheim 1.0, inspired by the Deep North.**
 
 Some endgame magical equipment requires a **level 6 Galdr Table** for its final upgrades, but vanilla building progression does not provide the necessary improvement.

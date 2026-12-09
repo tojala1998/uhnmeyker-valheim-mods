@@ -1,15 +1,15 @@
 # Valheim mods by Uhnmeyker
 
-Source for my Valheim mods, one folder per mod, with shared build settings at the root. Each mod's own `README.md` is the page published on Hexium, plus build notes.
+Source for my Valheim mods, one folder per mod, with shared build settings at the root. Each mod's own `README.md` is the page published on Hexium, plus build notes. All of them are on Hexium: **[valheim.hexium.gg/teams/Uhnmeyker](https://valheim.hexium.gg/teams/Uhnmeyker)**.
 
-| Folder | Mod | Version | License |
-|---|---|---|---|
-| [`JotunnsBellows`](JotunnsBellows) | Black Forge Level 7: a Deep North-themed Black Forge improvement | 1.0.4 | MIT |
-| [`JotunnsFocus`](JotunnsFocus) | Galdr Table Level 6: a Deep North-themed Galdr Table improvement | 1.0.0 | MIT |
-| [`StairCorners`](StairCorners) | Six matching inner and outer stair corners for Stone, Black Marble and Grausten (a MissingPieces fork) | 1.0.0 | WTFPL (upstream's) |
-| [`CapeOfTheCallerFix`](CapeOfTheCallerFix) | Lowers the Cape of the Caller crafting requirement so quality 4 works at a level 6 Galdr Table | 1.0.0 | MIT |
-| [`DebugFlyAnimationToggle`](DebugFlyAnimationToggle) | Unofficial Zen.ModLib addon that toggles its debug-fly animation | 1.0.0 | MIT |
-| [`ServerDevcommands-VanillaItemPickup`](ServerDevcommands-VanillaItemPickup) | Fork of JereKuusela's Server Devcommands that leaves vanilla auto-pickup alone | 1.115.1 | Unlicense (upstream's) |
+| Folder | Mod | Version | License | Hexium |
+|---|---|---|---|---|
+| [`JotunnsBellows`](JotunnsBellows) | Black Forge Level 7: a Deep North-themed Black Forge improvement | 1.0.4 | MIT | [Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/JotunnsBellows) |
+| [`JotunnsFocus`](JotunnsFocus) | Galdr Table Level 6: a Deep North-themed Galdr Table improvement | 1.0.0 | MIT | [Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/JotunnsFocus) |
+| [`StairCorners`](StairCorners) | Six matching inner and outer stair corners for Stone, Black Marble and Grausten (a MissingPieces fork) | 1.0.0 | WTFPL (upstream's) | [Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/StairCorners) |
+| [`CapeOfTheCallerFix`](CapeOfTheCallerFix) | Lowers the Cape of the Caller crafting requirement so quality 4 works at a level 6 Galdr Table | 1.0.0 | MIT | [Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/CapeOfTheCallerFix) |
+| [`DebugFlyAnimationToggle`](DebugFlyAnimationToggle) | Unofficial Zen.ModLib addon that toggles its debug-fly animation | 1.0.0 | MIT | [Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/DebugFlyAnimationToggle) |
+| [`ServerDevcommands-VanillaItemPickup`](ServerDevcommands-VanillaItemPickup) | Fork of JereKuusela's Server Devcommands that leaves vanilla auto-pickup alone | 1.115.1 | Unlicense (upstream's) | [Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/Server_devcommands_VanillaItemPickup) |
 
 There is no license at the repository root: each folder carries the license that applies to it. Forks keep their upstream attribution (see each folder's `README.md` and notices).
 

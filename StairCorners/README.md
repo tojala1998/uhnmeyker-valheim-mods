@@ -1,5 +1,7 @@
 # Stair Corners
 
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/StairCorners)
+
 Finish your stairways with matching inner and outer corners for **Stone, Black Marble and Grausten**.
 
 Stair Corners is a standalone fork of MissingPieces that adds exactly six building pieces. MissingPieces is not required.

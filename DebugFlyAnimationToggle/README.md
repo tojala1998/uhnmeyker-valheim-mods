@@ -1,5 +1,7 @@
 # Debug Fly Animation Toggle for Zen.ModLib
 
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/DebugFlyAnimationToggle)
+
 An **unofficial, independent** client-side compatibility addon by **Uhnmeyker**.
 
 Restore Valheim's original debug-fly animation while keeping Zen.ModLib enabled, or switch back to Zen.ModLib's floating/falling pose at any time using the configuration toggle.

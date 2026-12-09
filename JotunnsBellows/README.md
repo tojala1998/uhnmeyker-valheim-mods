@@ -1,5 +1,7 @@
 # Jötunn's Bellows — Black Forge Level 7 Improvement
 
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/JotunnsBellows)
+
 **A lore-friendly Black Forge level 7 upgrade for Valheim 1.0, inspired by the Deep North.**
 
 Valheim's Ashlands and Deep North equipment can show quality level 4 upgrades that require a **level 7 Black Forge**, but the vanilla building progression does not provide a corresponding Black Forge improvement. It's a conspicuous omission in the 1.0 endgame.

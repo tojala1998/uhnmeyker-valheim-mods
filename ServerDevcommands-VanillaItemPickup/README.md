@@ -1,5 +1,7 @@
 # Server Devcommands - Vanilla Item Pickup (fork)
 
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/Server_devcommands_VanillaItemPickup)
+
 > **This is an unofficial fork of [JereKuusela's Server Devcommands](https://github.com/JereKuusela/valheim-dev)** (Unlicense / public domain), based on **1.115.0**. Fork version: **1.115.1**. All credit for the mod goes to JereKuusela.
 
 The original includes an `Automatic item pick up` setting (default on) that overwrites Valheim's `Player.m_enableAutoPickup` every time the player spawns. This fork removes that behavior so vanilla auto-pickup stays in control:
