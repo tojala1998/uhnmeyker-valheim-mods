@@ -1,0 +1,19 @@
+{
+  "baseline": "JotunnsBellows 1.0.4",
+  "sourceSHA256": {
+    "Plugin.cs": "81810ad26aaae40bfbf1094a477cd382041f15e8b5feb2ba614ff562953b67a3",
+    "ModelAssets.cs": "4b3ec6086f99942a4df9f02687fd180425d807e9c1c45f635e825f6a28016c53",
+    "BellowsRegistration.cs": "4feaae027d87685da3229b338197d81576acd3e6e4da905b182b7b09cd7e575d"
+  },
+  "ReadTextureMatchesBaselineExactly": true,
+  "adaptations": [
+    "Focus names and resource IDs",
+    "Standing Loom donor and menu predecessor; Galdr Table station",
+    "Focus model and collider/connection dimensions",
+    "Focus crystal transform animation",
+    "5 Frostwood, 5 NornThread, 3 FrostCore, 10 Eitr, 1 Gold"
+  ],
+  "stationRangeMetres": 4,
+  "liveRetestPending": true,
+  "scope": "Historical 0.1.1 runtime rebase record. Current recipe is documented in BUILD.md and results.json."
+}

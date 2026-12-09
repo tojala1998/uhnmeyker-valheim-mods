@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>JotunnsFocus</AssemblyName>
+    <RootNamespace>JotunnsFocus</RootNamespace>
+    <Version>0.1.4</Version>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GameLibsPath Condition="'$(GameLibsPath)' == ''">$(MSBuildProjectDirectory)\..\Libs</GameLibsPath>
+    <LibsPath Condition="'$(LibsPath)' == ''">$(MSBuildProjectDirectory)\..\Libs</LibsPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Source\**\*.cs" />
+    <EmbeddedResource Include="Assets\focus.jbm" LogicalName="JotunnsFocus.focus.jbm" />
+    <EmbeddedResource Include="Assets\icon.rgba" LogicalName="JotunnsFocus.icon.rgba" />
+    <Reference Include="BepInEx"><HintPath>$(LibsPath)\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(LibsPath)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="assembly_valheim"><HintPath>$(GameLibsPath)\assembly_valheim.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="assembly_utils"><HintPath>$(GameLibsPath)\assembly_utils.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="assembly_guiutils"><HintPath>$(GameLibsPath)\assembly_guiutils.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameLibsPath)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameLibsPath)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(GameLibsPath)\UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="CheckLibraries" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(GameLibsPath)\assembly_valheim.dll')" Text="Set ValheimPath and BepInExPath, or GameLibsPath and LibsPath. See BUILD.md." />
+    <Error Condition="!Exists('$(LibsPath)\BepInEx.dll')" Text="BepInEx 5 core libraries are missing; set BepInExPath or LibsPath." />
+    <Error Condition="!Exists('Assets\focus.jbm')" Text="Model asset is missing. Restore the Assets folder from the source package." />
+  </Target>
+</Project>
+

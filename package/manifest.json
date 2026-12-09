@@ -1,0 +1,9 @@
+{
+  "name": "JotunnsFocus",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Galdr Table Level 6 for Valheim 1.0. Jötunn's Focus adds a Deep North-themed Galdr Table improvement / Galdr Table upgrade.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2351"
+  ]
+}

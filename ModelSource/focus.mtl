@@ -1,0 +1,27 @@
+newmtl Timber
+Kd 1 1 1
+map_Kd textures/Timber.png
+
+newmtl Endgrain
+Kd 1 1 1
+map_Kd textures/Endgrain.png
+
+newmtl Bloodgold
+Kd 1 1 1
+map_Kd textures/Bloodgold.png
+
+newmtl Nornthread
+Kd 1 1 1
+map_Kd textures/Nornthread.png
+
+newmtl Carving
+Kd 1 1 1
+map_Kd textures/Carving.png
+
+newmtl Frost
+Kd 1 1 1
+map_Kd textures/Frost.png
+
+newmtl Inlay
+Kd 1 1 1
+map_Kd textures/Inlay.png

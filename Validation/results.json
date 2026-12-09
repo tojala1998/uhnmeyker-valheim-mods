@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-21",
+  "testBuild": "0.1.4",
+  "runtimeBaseline": "Bellows 1.0.4",
+  "priorLiveTest": "User confirmed runtime functionality and approved the later model appearance and 0.1.3 recipe display; 0.1.4 description awaits in-game review",
+  "correctedTextureReaderMatchesBaselineExactly": true,
+  "gameVersion": "1.0.20",
+  "steamBuild": 25909357,
+  "compile": {
+    "errors": 0,
+    "warnings": 2,
+    "sdk": "8.0.425",
+    "references": "installed unmodified game assemblies and BepInEx 5 reference libraries"
+  },
+  "assetIntegrity": {
+    "status": "PASS",
+    "parts": 7,
+    "triangles": 2866,
+    "materials": 7,
+    "iconBytes": 65536
+  },
+  "embeddedResources": [
+    "JotunnsFocus.focus.jbm",
+    "JotunnsFocus.icon.rgba"
+  ],
+  "nativeCodeInspected": [
+    "Version.CurrentVersion",
+    "StationExtension.FindExtensions",
+    "StationExtension.ExtensionInList",
+    "CraftingStation.GetLevel",
+    "CraftingStation.GetExtentionCount",
+    "PieceTable.UpdateAvailable"
+  ],
+  "liveGameTested": false,
+  "publicReleaseReady": false,
+  "textureReaderIdenticalTo011": true,
+  "recipe": {
+    "Frostwood": 8,
+    "Gold": 5,
+    "FrostCore": 3,
+    "TrophyJotunWitch": 1
+  },
+  "newTrophyVerifiedFromInstalledPrefabAndLocalization": true,
+  "assetsAndVisualCodeIdenticalTo012": true,
+  "archiveIntegrity": "PASS",
+  "packagedDllMatchesBuild": true,
+  "description": "Galdr Table improvement – This crystal draws magic into a fine point. The rest requires a steady hand.",
+  "descriptionVerifiedInCompiledDll": true,
+  "modelRecipeAndRegistrationIdenticalTo013": true
+}

@@ -1,0 +1,24 @@
+{
+  "parts": 7,
+  "triangles": 2866,
+  "materials": [
+    "Timber",
+    "Endgrain",
+    "Bloodgold",
+    "Nornthread",
+    "Carving",
+    "Frost",
+    "Inlay"
+  ],
+  "crystalPivot": [
+    0,
+    1.82,
+    0
+  ],
+  "tabletopHeight": 1.291,
+  "dimensions": [
+    1.28,
+    2.32,
+    0.87
+  ]
+}

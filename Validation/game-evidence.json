@@ -1,0 +1,303 @@
+{
+  "version": "1.0.20",
+  "steamBuild": 25909357,
+  "assemblySHA256": "94998885b103d6e5f5480123eaee0a093e82af2ddeeee37536c15bf555f24f3a",
+  "prefabs": {
+    "Frostwood": [
+      {
+        "object": "log (1)",
+        "materials": [
+          "frostwood_mat"
+        ]
+      },
+      {
+        "object": "Frostwood",
+        "item": {
+          "m_name": "$item_frostwood",
+          "m_description": "$item_frostwood_description",
+          "m_buildPieces": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      }
+    ],
+    "NornThread": [
+      {
+        "object": "default",
+        "materials": [
+          "nornthread_mat"
+        ]
+      },
+      {
+        "object": "NornThread",
+        "item": {
+          "m_name": "$item_nornthread",
+          "m_description": "$item_nornthread_description",
+          "m_buildPieces": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      }
+    ],
+    "FrostCore": [
+      {
+        "object": "default",
+        "materials": [
+          "FrostCore_mat"
+        ]
+      },
+      {
+        "object": "FrostCore",
+        "item": {
+          "m_name": "$item_frostcore",
+          "m_description": "$item_frostcore_description",
+          "m_buildPieces": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      }
+    ],
+    "Eitr": [
+      {
+        "object": "core",
+        "materials": [
+          "eitr"
+        ]
+      },
+      {
+        "object": "Eitr",
+        "item": {
+          "m_name": "$item_eitr",
+          "m_description": "$item_eitr_description",
+          "m_buildPieces": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      }
+    ],
+    "piece_magetable_ext4": [
+      {
+        "object": "high",
+        "materials": [
+          "loom_mat"
+        ]
+      },
+      {
+        "object": "low",
+        "materials": [
+          "loom_mat"
+        ]
+      },
+      {
+        "object": "Loom.002_Cylinder.004",
+        "materials": [
+          "loom_mat"
+        ]
+      },
+      {
+        "object": "Loom.003_Cylinder.005",
+        "materials": [
+          "loom_mat"
+        ]
+      },
+      {
+        "object": "Loom.006_Cylinder.008",
+        "materials": [
+          "loom_mat"
+        ]
+      },
+      {
+        "object": "Loom.007_Cylinder.009",
+        "materials": [
+          "loom_mat"
+        ]
+      },
+      {
+        "object": "Loom.008_Cylinder.010",
+        "materials": [
+          "loom_mat"
+        ]
+      },
+      {
+        "object": "Loom.009_Cylinder.011",
+        "materials": [
+          "loom_mat"
+        ]
+      }
+    ],
+    "piece_magetable": [
+      {
+        "object": "high",
+        "materials": [
+          "magetable_mat"
+        ]
+      },
+      {
+        "object": "low",
+        "materials": [
+          "magetable_mat"
+        ]
+      },
+      {
+        "object": "high",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "low",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "high",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "low",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "MageTableBroken.001_Cylinder.015",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "MageTableBroken.013_Cylinder.027",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "MageTableBroken.014_Cylinder.028",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "MageTableBroken.015_Cylinder.029",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "MageTableBroken.018_Cylinder.032",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      },
+      {
+        "object": "MageTableBroken.019_Cylinder.033",
+        "materials": [
+          "magetablebroken_mat"
+        ]
+      }
+    ],
+    "Hammer": [],
+    "piece_magetable_ext4_settings": [
+      {
+        "m_name": "$piece_magetable_ext4",
+        "m_category": 1,
+        "m_isUpgrade": 1,
+        "m_craftingStation": {
+          "m_FileID": 0,
+          "m_PathID": 7046795718547011225
+        }
+      },
+      {
+        "m_craftingStation": {
+          "m_FileID": 0,
+          "m_PathID": 7046795718547011225
+        },
+        "m_maxStationDistance": 5.0,
+        "m_stack": 0
+      }
+    ],
+    "piece_magetable_settings": [
+      {
+        "m_name": "$piece_magetable",
+        "m_category": 1,
+        "m_isUpgrade": 0,
+        "m_craftingStation": {
+          "m_FileID": 0,
+          "m_PathID": -5353929070899507715
+        }
+      },
+      {
+        "m_name": "$piece_magetable"
+      }
+    ],
+    "Gold": [
+      {
+        "object": "model",
+        "materials": [
+          "BloodGoldBar_mat"
+        ]
+      },
+      {
+        "object": "Gold",
+        "item": {
+          "m_name": "$item_gold",
+          "m_description": "$item_gold_description"
+        }
+      }
+    ],
+    "TrophyJotunWitch": [
+      {
+        "object": "TrophyJotunWitch",
+        "asset": "Assets/GameElements/Items/trophies/TrophyJotunWitch.prefab",
+        "item": {
+          "m_name": "$item_trophy_jotunwitch",
+          "m_description": "$item_trophy_jotunwitch_description"
+        },
+        "englishName": "Hexen Trophy",
+        "verification": {
+          "date": "2026-10-21",
+          "prefabSource": "valheim_Data/StreamingAssets/SoftRef/Bundles/c4210710",
+          "nameSource": "valheim_Data/resources.assets / localization",
+          "gameVersion": "1.0.20"
+        }
+      }
+    ]
+  },
+  "materialNames": [
+    "crystal_window_purple",
+    "flying_crystal",
+    "crystal",
+    "battleaxe_crystal",
+    "FW_CrystalAxe_mat",
+    "crystal_exterior",
+    "crystal_shards",
+    "runed_furniture_worn_mat",
+    "crystal_charredrcase",
+    "CrystalAxe_mat",
+    "Runestone",
+    "runed_furniture_mat",
+    "runestoneMat",
+    "crystal_window",
+    "crystal_window_lod",
+    "RuneTile_mat",
+    "magetable_mat",
+    "magetable_smoke_flames",
+    "CharredWeapons_crystal_mat",
+    "crystal_Dvergrcase",
+    "runetable_mat",
+    "magetablebroken_mat",
+    "magetable_smoke",
+    "PortalRunes",
+    "frostwood_mat",
+    "frostwood_worn_mat",
+    "magetable_smoke_cinder",
+    "magetable_smoke_edge"
+  ]
+}
