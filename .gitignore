@@ -3,5 +3,8 @@ obj/
 dist/
 .vs/
 *.user
+*.suo
+lib/
+Local.Build.props
 __pycache__/
 *.blend1

@@ -1,13 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="Local.Build.props" Condition="Exists('Local.Build.props')" />
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <LangVersion>latest</LangVersion>
     <AssemblyName>JotunnsBellows</AssemblyName>
     <RootNamespace>JotunnsBellows</RootNamespace>
-    <Version>0.1.0</Version>
+    <Version>1.0.4</Version>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <LibsPath Condition="'$(LibsPath)' == ''">C:\Users\tyler\OneDrive - WorcLab\Desktop\Valheim Modding\Libs</LibsPath>
+    <LibsPath Condition="'$(LibsPath)' == ''">$(MSBuildProjectDirectory)\lib</LibsPath>
     <GameLibsPath Condition="'$(GameLibsPath)' == ''">$(LibsPath)</GameLibsPath>
   </PropertyGroup>
   <ItemGroup>
@@ -24,7 +25,7 @@
     <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(GameLibsPath)\UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
   <Target Name="CheckLibraries" BeforeTargets="ResolveReferences">
-    <Error Condition="!Exists('$(GameLibsPath)\assembly_valheim.dll')" Text="Set LibsPath to your Valheim reference-library folder. See README.md." />
+    <Error Condition="!Exists('$(GameLibsPath)\assembly_valheim.dll')" Text="Set LibsPath to your reference-library folder (see Building from source in README.md)." />
     <Error Condition="!Exists('Assets\bellows.jbm')" Text="Model asset is missing. Restore the Assets folder from the source package." />
   </Target>
 </Project>
