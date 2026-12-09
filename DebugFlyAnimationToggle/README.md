@@ -1,6 +1,6 @@
 # Debug Fly Animation Toggle for Zen.ModLib
 
-[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/DebugFlyAnimationToggle)
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/DebugFlyAnimationToggle) · [Source on GitHub](https://github.com/tojala1998/uhnmeyker-valheim-mods/tree/main/DebugFlyAnimationToggle)
 
 An **unofficial, independent** client-side compatibility addon by **Uhnmeyker**.
 

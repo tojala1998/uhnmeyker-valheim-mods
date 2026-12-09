@@ -1,6 +1,6 @@
 # Jötunn's Bellows — Black Forge Level 7 Improvement
 
-[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/JotunnsBellows)
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/JotunnsBellows) · [Source on GitHub](https://github.com/tojala1998/uhnmeyker-valheim-mods/tree/main/JotunnsBellows)
 
 **A lore-friendly Black Forge level 7 upgrade for Valheim 1.0, inspired by the Deep North.**
 

@@ -1,6 +1,6 @@
 # Stair Corners
 
-[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/StairCorners)
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/StairCorners) · [Source on GitHub](https://github.com/tojala1998/uhnmeyker-valheim-mods/tree/main/StairCorners)
 
 Finish your stairways with matching inner and outer corners for **Stone, Black Marble and Grausten**.
 

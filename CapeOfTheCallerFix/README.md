@@ -1,6 +1,6 @@
 # Cape of the Caller Fix
 
-[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/CapeOfTheCallerFix)
+[Also published on Hexium](https://valheim.hexium.gg/mods/Uhnmeyker/CapeOfTheCallerFix) · [Source on GitHub](https://github.com/tojala1998/uhnmeyker-valheim-mods/tree/main/CapeOfTheCallerFix)
 
 **THIS ENTIRE MOD IS A SPOILER, IF YOU DON'T KNOW WHAT IT IS, LEAVE THE PAGE NOW**
 
