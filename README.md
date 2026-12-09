@@ -20,7 +20,7 @@ There is no license at the repository root: each folder carries the license that
 3. Build everything, or one mod:
 
 ```
-dotnet build ValheimMods.sln -c Release
+dotnet build uhnmeyker-valheim-mods.sln -c Release
 dotnet build JotunnsBellows\JotunnsBellows.csproj -c Release
 ```
 
