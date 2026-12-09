@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jbm binary
+*.rgba binary
+*.meshbin binary
+*.png binary
+*.gif binary
+*.glb binary
+*.dll binary
+*.zip binary

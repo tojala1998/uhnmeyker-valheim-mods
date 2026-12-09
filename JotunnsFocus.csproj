@@ -1,14 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="Local.Build.props" Condition="Exists('Local.Build.props')" />
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <LangVersion>latest</LangVersion>
     <AssemblyName>JotunnsFocus</AssemblyName>
     <RootNamespace>JotunnsFocus</RootNamespace>
-    <Version>0.1.4</Version>
+    <Version>1.0.0</Version>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <GameLibsPath Condition="'$(GameLibsPath)' == ''">$(MSBuildProjectDirectory)\..\Libs</GameLibsPath>
-    <LibsPath Condition="'$(LibsPath)' == ''">$(MSBuildProjectDirectory)\..\Libs</LibsPath>
+    <LibsPath Condition="'$(LibsPath)' == ''">$(MSBuildProjectDirectory)\lib</LibsPath>
+    <GameLibsPath Condition="'$(GameLibsPath)' == ''">$(LibsPath)</GameLibsPath>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="Source\**\*.cs" />
@@ -24,8 +25,8 @@
     <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(GameLibsPath)\UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
   <Target Name="CheckLibraries" BeforeTargets="ResolveReferences">
-    <Error Condition="!Exists('$(GameLibsPath)\assembly_valheim.dll')" Text="Set ValheimPath and BepInExPath, or GameLibsPath and LibsPath. See BUILD.md." />
-    <Error Condition="!Exists('$(LibsPath)\BepInEx.dll')" Text="BepInEx 5 core libraries are missing; set BepInExPath or LibsPath." />
+    <Error Condition="!Exists('$(GameLibsPath)\assembly_valheim.dll')" Text="Set LibsPath to your reference-library folder (see Building from source in README.md)." />
+    <Error Condition="!Exists('$(LibsPath)\BepInEx.dll')" Text="BepInEx.dll not found in LibsPath (see Building from source in README.md)." />
     <Error Condition="!Exists('Assets\focus.jbm')" Text="Model asset is missing. Restore the Assets folder from the source package." />
   </Target>
 </Project>

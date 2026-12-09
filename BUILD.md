@@ -3,10 +3,10 @@
 Use .NET SDK 8 and your legally installed Valheim 1.0.20 managed libraries plus BepInEx 5 core libraries. No game DLLs are distributed.
 
 ```powershell
-dotnet build JotunnsFocus.csproj -c Release -p:ValheimPath="D:\SteamLibrary\steamapps\common\Valheim" -p:BepInExPath="C:\path\to\BepInEx"
+dotnet build JotunnsFocus.csproj -c Release -p:LibsPath="C:\path\to\Libs"
 ```
 
-Alternatively set `GameLibsPath` and `LibsPath` directly. Output: `bin/Release/netstandard2.1/JotunnsFocus.dll`. Copy only that DLL to a test profile’s `BepInEx/plugins/JotunnsFocus/` directory.
+Or copy `Local.Build.props.example` to `Local.Build.props` and set `LibsPath` there. `GameLibsPath` defaults to `LibsPath` and can point at a separate folder for the Valheim assemblies. Output: `bin/Release/netstandard2.1/JotunnsFocus.dll`. Copy only that DLL to a test profile’s `BepInEx/plugins/JotunnsFocus/` directory.
 
 Optional model regeneration: Python 3 with NumPy and Pillow, then `python ModelSource/generate.py`. The generated JBM mesh, textures, and raw RGBA icon are embedded in the DLL. Unity Editor and asset bundles are not required. Textured OBJ/MTL, seven texture PNGs, and an animated GLB are included for editing and preview; Y is up and dimensions are metres. Animation operates on the crystal transform, without modifying shared mesh data.
 
